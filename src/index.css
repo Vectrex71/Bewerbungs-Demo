@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #000000;
+  color: #ededed;
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* Auto-hide cursor during demo playback */
+.hide-cursor, .hide-cursor * {
+  cursor: none !important;
+}
+
+/* Hardware-accelerated GPU cached text glow filters for 60/120 FPS scroller */
+.font-orbitron {
+  font-family: 'Orbitron', 'Space Grotesk', 'Inter', monospace, sans-serif;
+}
+
+.scroller-text-glow {
+  text-shadow: 0 0 12px rgba(0, 240, 255, 0.95), 0 0 26px rgba(0, 210, 255, 0.65), 0 0 48px rgba(0, 180, 255, 0.35);
+  transform: translateZ(0);
+  will-change: transform;
+}
+
+.scroller-title-glow {
+  text-shadow: 0 0 18px rgba(255, 255, 255, 0.95), 0 0 36px rgba(0, 240, 255, 0.85), 0 0 65px rgba(0, 200, 240, 0.5);
+  transform: translateZ(0);
+  will-change: transform;
+}
+
+.scroller-header-glow {
+  text-shadow: 0 0 10px rgba(0, 240, 255, 0.95), 0 0 22px rgba(0, 229, 255, 0.6);
+  transform: translateZ(0);
+  will-change: transform;
+}
+
+.scroller-finale-glow {
+  text-shadow: 0 0 20px rgba(255, 255, 255, 1.0), 0 0 42px rgba(0, 240, 255, 0.95), 0 0 75px rgba(0, 200, 240, 0.6);
+  transform: translateZ(0);
+  will-change: transform;
+}
+
+/* High-contrast badge plate for THE WORLD'S FIRST AI DEMO */
+.ai-demo-hero-badge {
+  background: rgba(3, 8, 20, 0.78);
+  border: 1px solid rgba(0, 240, 255, 0.5);
+  box-shadow: 0 0 35px rgba(0, 0, 0, 0.95), inset 0 0 25px rgba(0, 240, 255, 0.18), 0 0 20px rgba(0, 240, 255, 0.35);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.ai-demo-hero-text {
+  text-shadow: 
+    -1.5px -1.5px 0 #000, 
+     1.5px -1.5px 0 #000, 
+    -1.5px  1.5px 0 #000, 
+     1.5px  1.5px 0 #000, 
+     0 3px 14px rgba(0, 0, 0, 0.95),
+     0 0 25px rgba(0, 255, 255, 0.9);
+  -webkit-text-stroke: 1px rgba(0, 0, 0, 0.7);
+}
+
+/* Authentic Cinematic Ken Burns Animations (Each slide has unique dynamic pan & zoom) */
+@keyframes kenBurnsSlide0 {
+  0%   { transform: scale(1.00) translate(0%, 0%); }
+  100% { transform: scale(1.18) translate(-2.6%, -1.8%); }
+}
+
+@keyframes kenBurnsSlide1 {
+  0%   { transform: scale(1.18) translate(2.2%, 1.6%); }
+  100% { transform: scale(1.03) translate(-1.4%, -0.8%); }
+}
+
+@keyframes kenBurnsSlide2 {
+  0%   { transform: scale(1.02) translate(-2.8%, 0.9%); }
+  100% { transform: scale(1.17) translate(2.4%, -1.5%); }
+}
+
+@keyframes kenBurnsSlide3 {
+  0%   { transform: scale(1.19) translate(0.6%, -2.2%); }
+  100% { transform: scale(1.04) translate(-0.8%, 1.8%); }
+}
+
+@keyframes kenBurnsSlide4 {
+  0%   { transform: scale(1.01) translate(2.5%, -1.8%); }
+  100% { transform: scale(1.18) translate(-2.2%, 1.6%); }
+}
+
+@keyframes kenBurnsSlide5 {
+  0%   { transform: scale(1.20) translate(-2.2%, -1.6%); }
+  100% { transform: scale(1.03) translate(1.8%, 1.2%); }
+}
+
+.kenburns-0 { animation: kenBurnsSlide0 16s ease-in-out infinite alternate; will-change: transform; }
+.kenburns-1 { animation: kenBurnsSlide1 16s ease-in-out infinite alternate; will-change: transform; }
+.kenburns-2 { animation: kenBurnsSlide2 16s ease-in-out infinite alternate; will-change: transform; }
+.kenburns-3 { animation: kenBurnsSlide3 16s ease-in-out infinite alternate; will-change: transform; }
+.kenburns-4 { animation: kenBurnsSlide4 16s ease-in-out infinite alternate; will-change: transform; }
+.kenburns-5 { animation: kenBurnsSlide5 16s ease-in-out infinite alternate; will-change: transform; }

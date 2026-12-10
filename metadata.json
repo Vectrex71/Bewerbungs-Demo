@@ -1,0 +1,6 @@
+{
+  "name": "Demoscene Realtime Engine",
+  "description": "Echtzeit-Demoscene Framework mit 60fps WebGL/Shader-Pipeline, modularem Asset-Loader und speichereffizientem Szenen-Management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
